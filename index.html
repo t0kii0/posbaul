@@ -1,120 +1,79 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <main class= "pos-container">
-        <header class="top-bar">
-            <div>
-            <img src="assets/imagen_circular_recortada (1).png" class="logo" alt="Baul">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="pos-container">
+      <header class="top-bar">
+        <div>
+          <img src="assets/caja-de-luz-5-_1_.jpg" class="logo" alt="Baul" />
         </div>
 
         <div>
-            <span class="clock" id="clock">
-           
-            </span>
+          <span class="clock" id="clock"> </span>
         </div>
-        </header>
+      </header>
 
-        <section class="main-content">
-            <section class="ventas-container">
-                <table class="ventas-table">
-                    <thead>
-                        <tr>
-                            <th></th>
-                            <th>Codigo</th>
-                            <th>Nombre</th>
-                            <th>precio</th>
-                            <th>Cantidad</th>
-                        </tr>
-                    </thead>
-                    <tbody id="ventas-body">
-                    
-                    </tbody>
-                </table>
-            </section>
-            <section class="voucher-container">
+      <section class="main-content">
+        <section class="ventas-container">
+          <table class="ventas-table">
+            <thead>
+              <tr>
+                <th></th>
+                <th>Codigo</th>
+                <th>Nombre</th>
+                <th>precio</th>
+                <th>Cantidad</th>
+              </tr>
+            </thead>
+            <tbody id="ventas-body"></tbody>
+          </table>
+        </section>
+        <section class="voucher-container">
+          <table class="voucher-table">
+            <thead>
+              <tr>
+                <th>Producto</th>
+                <th>Precio un.</th>
+                <th>Cantidad</th>
+                <th>Total</th>
+              </tr>
+            </thead>
 
-        <table class="voucher-table">
+            <tbody id="voucher-body"></tbody>
+          </table>
 
-          <thead>
+          <!-- TOTAL -->
 
-            <tr>
+          <div class="total-container">
+            <span class="total-label"> TOTAL = </span>
 
-              <th>Producto</th>
-              <th>Precio un.</th>
-              <th>Cantidad</th>
-              <th>Total</th>
-
-            </tr>
-
-          </thead>
-
-          <tbody id="voucher-body">
-
-          </tbody>
-
-        </table>
-
-        <!-- TOTAL -->
-
-        <div class="total-container">
-
-          <span class="total-label">
-            TOTAL =
-          </span>
-
-          <span id="total-general">
-            $0
-          </span>
-
-        </div>
-
+            <span id="total-general"> $0 </span>
+          </div>
+        </section>
       </section>
 
-        </section>
-
       <footer class="buttons-container">
+        <div class="left-buttons">
+          <button id="btn-delete" type="button">Eliminar</button>
 
+          <button id="btn-clear" type="button">Limpiar</button>
+        </div>
 
-    <div class="left-buttons">
-         <button id="btn-delete" type="button">
-        Eliminar
-    </button>
-
-     <button id="btn-clear" type="button">
-        Limpiar
-    </button>
-
-    </div>
-
-   
-
-    <div class="right-buttons">
-        <button id="btn-print" type="button">
-        Imprimir
-    </button>
-
-    </div>
-    <div class="bottom-button">
-        <button id="btn-register" type="button">
-        Registrar Venta
-    </button>
-    </div>
-
-</footer>
-<input
-    type="text"
-    id="scanner-input"
-    autocomplete="off"
-/>
-    </main> 
+        <div class="right-buttons">
+          <button id="btn-print" type="button">Imprimir</button>
+        </div>
+        <div class="bottom-button">
+          <button id="btn-register" type="button">Registrar Venta</button>
+        </div>
+      </footer>
+      <input type="text" id="scanner-input" autocomplete="off" />
+    </main>
 
     <script src="script.js"></script>
-    
-</body>
+  </body>
 </html>
